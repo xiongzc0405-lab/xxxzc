@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>钢管晚报｜2026-12-18</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page-bg: #f4f1ec;
+      --card-bg: #fffdfa;
+      --steel: #173f5f;
+      --text: #252b31;
+      --muted: #5b6771;
+      --line: #d8dee2;
+      --link: #125f89;
+      --attention: #7a3e00;
+      --attention-bg: #fff0d2;
+      --up: #a1261f;
+      --down: #146c43;
+    }
+
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--page-bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+    [hidden] { display: none !important; }
+    a {
+      color: var(--link);
+      overflow-wrap: anywhere;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    a:focus-visible {
+      outline: 3px solid #9a5200;
+      outline-offset: 3px;
+    }
+    .page {
+      width: calc(100% - 32px);
+      max-width: 750px;
+      margin: 0 auto;
+      padding: 24px 0 40px;
+    }
+    .masthead {
+      padding: 24px;
+      border-top: 4px solid var(--steel);
+      border-bottom: 1px solid var(--line);
+      background: var(--card-bg);
+    }
+    .eyebrow {
+      margin: 0 0 6px;
+      color: var(--muted);
+      font-size: 0.875rem;
+      letter-spacing: 0.04em;
+    }
+    h1 {
+      margin: 0 0 16px;
+      color: var(--steel);
+      font-size: clamp(1.65rem, 5vw, 2.2rem);
+      line-height: 1.3;
+      overflow-wrap: anywhere;
+    }
+    .meta { margin: 0; color: var(--muted); }
+    .meta p { margin: 2px 0; }
+    .notice {
+      display: inline-block;
+      margin: 16px 0 0;
+      padding: 2px 10px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      color: var(--steel);
+      background: #f3f6f8;
+      font-size: 0.875rem;
+      font-weight: 700;
+    }
+    .summary-box {
+      margin-top: 16px;
+      padding: 13px 15px;
+      border-left: 4px solid var(--steel);
+      border-radius: 0 6px 6px 0;
+      background: #eef3f6;
+    }
+    .edition-tag {
+      display: inline-block;
+      margin: 0 0 6px;
+      padding: 1px 8px;
+      border-radius: 4px;
+      background: var(--steel);
+      color: #ffffff;
+      font-size: 0.875rem;
+      font-weight: 700;
+    }
+    .summary-label {
+      margin: 0 0 2px;
+      color: var(--muted);
+      font-size: 0.875rem;
+      font-weight: 700;
+    }
+    .summary-text {
+      margin: 0;
+      color: var(--steel);
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.65;
+      overflow-wrap: anywhere;
+    }
+    .card {
+      min-width: 0;
+      margin-top: 16px;
+      padding: 22px 24px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--card-bg);
+    }
+    .card-header {
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    .card h2, .site-footer h2 {
+      margin: 0;
+      color: var(--steel);
+      font-size: 1.2rem;
+      line-height: 1.4;
+    }
+    .section-note {
+      margin: 5px 0 0;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+    .section-visual {
+      height: 92px;
+      margin-top: 14px;
+      border-radius: 6px;
+      background-color: #dbe6ed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    .section-visual[data-has-image="false"] {
+      background-image: linear-gradient(135deg, #dbe6ed 0%, #edf2f5 100%);
+    }
+    .table-wrap { margin-top: 14px; overflow-x: auto; }
+    .price-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+    .price-table caption {
+      margin-bottom: 6px;
+      color: var(--muted);
+      font-size: 0.875rem;
+      text-align: left;
+    }
+    .price-table th, .price-table td {
+      padding: 7px 8px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      overflow-wrap: anywhere;
+    }
+    .price-table thead th { background: #f1f5f7; color: var(--steel); }
+    .change-up { color: var(--up); font-weight: 700; }
+    .change-down { color: var(--down); font-weight: 700; }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .news-list, .source-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .news-item { padding: 18px 0; border-bottom: 1px solid var(--line); }
+    .news-item:first-child { padding-top: 14px; }
+    .news-item:last-child { padding-bottom: 0; border-bottom: 0; }
+    .item-head { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+    .item-title { margin: 0; font-size: 1rem; line-height: 1.55; }
+    .topic { font-weight: 700; text-decoration: none; }
+    .topic:hover { text-decoration: underline; }
+    .attention {
+      display: inline-block;
+      padding: 0 7px;
+      border: 1px solid #b87514;
+      border-radius: 4px;
+      background: var(--attention-bg);
+      color: var(--attention);
+      font-size: 0.875rem;
+      font-weight: 800;
+      line-height: 1.6;
+    }
+    .item-text { margin: 8px 0; overflow-wrap: anywhere; }
+    .market-data {
+      margin: 8px 0;
+      padding: 7px 10px;
+      border-left: 3px solid var(--steel);
+      background: #f1f5f7;
+      overflow-wrap: anywhere;
+    }
+    .source { margin: 6px 0 0; color: var(--muted); font-size: 0.875rem; }
+    .empty-note { margin: 14px 0 0; color: var(--muted); font-size: 0.9rem; }
+    .weekend-box {
+      margin-top: 16px;
+      padding: 22px 24px;
+      border: 1px solid var(--line);
+      border-left: 4px solid #b87514;
+      border-radius: 8px;
+      background: var(--card-bg);
+    }
+    .weekend-label {
+      margin: 0 0 8px;
+      color: var(--attention);
+      font-size: 1rem;
+      font-weight: 800;
+    }
+    .weekend-summary { margin: 0 0 14px; overflow-wrap: anywhere; }
+    .next-week h3 {
+      margin: 0;
+      color: var(--steel);
+      font-size: 1.05rem;
+      line-height: 1.5;
+    }
+    .window-note { color: var(--muted); font-size: 0.875rem; font-weight: 400; }
+    .next-week ol { margin: 8px 0 0; padding-left: 1.5em; }
+    .next-week li { margin: 4px 0; overflow-wrap: anywhere; }
+    .next-week-empty { margin: 8px 0 0; color: var(--muted); font-size: 0.9rem; }
+    .empty-edition {
+      margin-top: 16px;
+      padding: 22px 24px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--card-bg);
+    }
+    .empty-edition p {
+      margin: 0;
+      color: var(--steel);
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+    .site-footer {
+      margin-top: 20px;
+      padding: 20px 24px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+    .source-list { margin-top: 8px; }
+    .source-list li { margin: 4px 0; }
+    .footer-note { margin: 14px 0 0; }
+
+    @media (max-width: 520px) {
+      .page { width: calc(100% - 24px); padding: 12px 0 28px; }
+      .masthead, .card, .weekend-box, .empty-edition { padding: 18px 16px; }
+      .site-footer { padding: 18px 4px; }
+      .section-visual { height: 76px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <p class="eyebrow">每日 18:00 · 内部行业信息简报</p>
+      <h1>钢管晚报｜<span data-report-date>2026-12-18</span></h1>
+      <div class="meta">
+        <p>日期：<time datetime="2026-12-18" data-report-date>2026-12-18</time></p>
+        <p>面向：<strong>衡阳钢管公司 340 厂电气车间</strong></p>
+        <p>最后更新：<time datetime="2026-12-18 02:26（Asia/Shanghai）" data-updated-at>2026-12-18 02:26（Asia/Shanghai）</time></p>
+      </div>
+      <p class="notice">仅供内部工作参考</p>
+      <div class="summary-box" data-headline><p class="summary-label">今日摘要</p><p class="summary-text">上海焊管镀锌管报价持稳，国内焊镀管窄幅盘整；Tenaris计划扩建美国无缝管厂。</p></div>
+    </header>
+
+    <main>
+      
+      <section class="card" id="market" data-section="market" aria-labelledby="market-title">
+        <header class="card-header">
+          <h2 id="market-title">原料与价格</h2>
+          <p class="section-note">无缝管、合金管、不锈钢管及原料｜仅列相对基准日涨跌绝对值超过 2% 的品种。</p>
+        </header>
+        <div class="section-visual" data-section-media="market" data-has-image="false" aria-hidden="true"></div>
+        
+        <ol class="news-list" data-items="market">
+          
+        </ol>
+        <p class="empty-note" data-empty="market">今日无重大变化</p>
+      </section>
+
+      <section class="card" id="supply" data-section="supply" aria-labelledby="supply-title">
+        <header class="card-header">
+          <h2 id="supply-title">行业与同行</h2>
+          <p class="section-note">钢厂与同行｜产量、检修、接单、库存</p>
+        </header>
+        <div class="section-visual" data-section-media="supply" data-has-image="false" aria-hidden="true"></div>
+        <ol class="news-list" data-items="supply">
+          <li class="news-item" data-item data-section-item="supply" data-topic="上海焊管镀锌管">
+      <div class="item-head">
+        <h3 class="item-title"><a class="topic" href="https://finance.sina.com.cn/money/future/indu/2026-12-17/doc-inkemupi1583811.shtml" target="_blank" rel="noopener noreferrer" data-headline-link>上海焊管镀锌管</a></h3>
+        <span class="attention" data-attention hidden>【关注】</span>
+      </div>
+      <p class="item-text" data-text>上海市场焊管、镀锌管价格持稳，终端多随用随采，需求减弱；协议资源到货叠加出货不畅，本地库存小幅累积。</p>
+      <p class="source">来源：<a href="https://finance.sina.com.cn/money/future/indu/2026-12-17/doc-inkemupi1583811.shtml" target="_blank" rel="noopener noreferrer" data-source-link>新浪财经</a></p>
+    </li>
+<li class="news-item" data-item data-section-item="supply" data-topic="国内焊镀管行情">
+      <div class="item-head">
+        <h3 class="item-title"><a class="topic" href="https://finance.sina.com.cn/money/future/indu/2026-12-17/doc-inkemupk6480112.shtml" target="_blank" rel="noopener noreferrer" data-headline-link>国内焊镀管行情</a></h3>
+        <span class="attention" data-attention hidden>【关注】</span>
+      </div>
+      <p class="item-text" data-text>17日国内焊镀管市场价格窄幅盘整，工程方以零星采购为主，市场焊镀管出货较昨放量后水平下滑。</p>
+      <p class="source">来源：<a href="https://finance.sina.com.cn/money/future/indu/2026-12-17/doc-inkemupk6480112.shtml" target="_blank" rel="noopener noreferrer" data-source-link>新浪财经</a></p>
+    </li>
+<li class="news-item" data-item data-section-item="supply" data-topic="Tenaris美国钢管产能投资">
+      <div class="item-head">
+        <h3 class="item-title"><a class="topic" href="https://www.sohu.com/a/1116281300_122014422" target="_blank" rel="noopener noreferrer" data-headline-link>Tenaris美国钢管产能投资</a></h3>
+        <span class="attention" data-attention hidden>【关注】</span>
+      </div>
+      <p class="item-text" data-text>Tenaris计划投入5.8亿美元扩建得克萨斯州贝城无缝钢管工厂，并计划投入9000万美元用于匹兹堡周边炼钢业务。</p>
+      <p class="source">来源：<a href="https://www.sohu.com/a/1116281300_122014422" target="_blank" rel="noopener noreferrer" data-source-link>搜狐</a></p>
+    </li>
+        </ol>
+        
+      </section>
+
+      <section class="card" id="downstream" data-section="downstream" aria-labelledby="downstream-title">
+        <header class="card-header">
+          <h2 id="downstream-title">下游需求</h2>
+          <p class="section-note">油气、电力锅炉、化工、机械</p>
+        </header>
+        <div class="section-visual" data-section-media="downstream" data-has-image="false" aria-hidden="true"></div>
+        <ol class="news-list" data-items="downstream">
+          
+        </ol>
+        <p class="empty-note" data-empty="downstream">今日无重大变化</p>
+      </section>
+
+      <section class="card" id="cost" data-section="cost" aria-labelledby="cost-title">
+        <header class="card-header">
+          <h2 id="cost-title">政策与成本</h2>
+          <p class="section-note">原燃料成本与政策｜铁矿石、焦煤、废钢、钼、镍</p>
+        </header>
+        <div class="section-visual" data-section-media="cost" data-has-image="false" aria-hidden="true"></div>
+        <ol class="news-list" data-items="cost">
+          
+        </ol>
+        <p class="empty-note" data-empty="cost">今日无重大变化</p>
+      </section>
+
+      <section class="card" id="industry" data-section="industry" aria-labelledby="industry-title">
+        <header class="card-header">
+          <h2 id="industry-title">电气与设备动向</h2>
+          <p class="section-note">标准、检修改造、数字化电气自动化</p>
+        </header>
+        <div class="section-visual" data-section-media="industry" data-has-image="false" aria-hidden="true"></div>
+        <ol class="news-list" data-items="industry">
+          
+        </ol>
+        <p class="empty-note" data-empty="industry">今日无重大变化</p>
+      </section>
+      
+      <aside class="weekend-box" data-weekend data-window-start="2026-12-21">
+  <div class="next-week" data-next-week>
+    <h3>下周关注 <span class="window-note">（下周一 2026-12-21 起）</span></h3>
+    <p class="next-week-empty">暂无重点关注。</p>
+  </div>
+</aside>
+    </main>
+
+    <footer class="site-footer">
+      <h2>来源清单</h2>
+      <ul class="source-list" data-sources>
+        <li data-source-item><a href="https://finance.sina.com.cn/money/future/indu/2026-12-17/doc-inkemupi1583811.shtml" target="_blank" rel="noopener noreferrer">新浪财经</a></li>
+<li data-source-item><a href="https://finance.sina.com.cn/money/future/indu/2026-12-17/doc-inkemupk6480112.shtml" target="_blank" rel="noopener noreferrer">新浪财经</a></li>
+<li data-source-item><a href="https://www.sohu.com/a/1116281300_122014422" target="_blank" rel="noopener noreferrer">搜狐</a></li>
+      </ul>
+      
+      <p class="footer-note">仅供内部工作参考；信息以原始来源为准。</p>
+    </footer>
+  </div>
+
+  
+
+  
+</body>
+</html>
